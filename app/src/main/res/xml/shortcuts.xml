@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="live_blur_overlay"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_blur"
+        android:shortcutShortLabel="@string/shortcut_blur_short"
+        android:shortcutLongLabel="@string/shortcut_blur_long">
+        <intent
+            android:action="com.example.action.OPEN_LIVE_BLUR"
+            android:targetPackage="com.aistudio.peelwall.rkvtzp"
+            android:targetClass="com.example.BlurOverlayActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="instant_ripple"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_ripple"
+        android:shortcutShortLabel="@string/shortcut_instant_short"
+        android:shortcutLongLabel="@string/shortcut_instant_long">
+        <intent
+            android:action="com.example.action.OPEN_INSTANT_RIPPLE"
+            android:targetPackage="com.aistudio.peelwall.rkvtzp"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="ripple_studio"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_ripple"
+        android:shortcutShortLabel="@string/shortcut_studio_short"
+        android:shortcutLongLabel="@string/shortcut_studio_long">
+        <intent
+            android:action="com.example.action.OPEN_RIPPLE_STUDIO"
+            android:targetPackage="com.aistudio.peelwall.rkvtzp"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="sticker_drawer"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_blur"
+        android:shortcutShortLabel="@string/shortcut_drawer_short"
+        android:shortcutLongLabel="@string/shortcut_drawer_long">
+        <intent
+            android:action="com.example.action.OPEN_STICKER_DRAWER"
+            android:targetPackage="com.aistudio.peelwall.rkvtzp"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+</shortcuts>

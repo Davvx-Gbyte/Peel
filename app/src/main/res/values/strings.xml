@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">PeelWall</string>
+
+    <!-- Shortcut strings -->
+    <string name="shortcut_blur_short">Live Blur</string>
+    <string name="shortcut_blur_long">Open PeelWall over blurred screen</string>
+    <string name="shortcut_instant_short">Instant Ripple</string>
+    <string name="shortcut_instant_long">Open PeelWall with instant ripple burst</string>
+    <string name="shortcut_studio_short">Ripple Studio</string>
+    <string name="shortcut_studio_long">Tune opening ripple glow and wave</string>
+    <string name="shortcut_drawer_short">Sticker Drawer</string>
+    <string name="shortcut_drawer_long">Open the PeelWall sticker drawer</string>
+    <string name="shortcut_picker_title">PeelWall Shortcuts</string>
+    <string name="notification_listener_label">PeelWall Live Alerts &amp; Covers</string>
+    <string name="daily_resume_channel_name">Daily Resume</string>
+    <string name="daily_resume_channel_desc">Scheduled AI-personalized Daily Resume briefings</string>
+    <string name="widget_daily_resume_name">Daily Resume</string>
+
+    <!-- Accessibility / Content Descriptions -->
+    <string name="cd_dock_stickers">Open sticker drawer</string>
+    <string name="cd_dock_backdrop">Open backdrop and blur settings</string>
+    <string name="cd_dock_studio">Toggle ripple studio calibration</string>
+    <string name="cd_dock_replay">Replay opening ripple wave</string>
+    <string name="cd_dock_live_blur">Open live blur overlay</string>
+    <string name="cd_peel_corner">Peel corner to remove sticker</string>
+    <string name="cd_sticker_stack">Widget stack card</string>
+    <string name="cd_close_sheet">Close panel</string>
+    <string name="cd_pin_shortcut">Pin Live Blur shortcut to home screen</string>
+    <string name="cd_pick_photo">Pick screenshot or wallpaper from gallery</string>
+    <string name="cd_reset_ripple">Reset ripple defaults</string>
+    <string name="cd_save_ripple">Save ripple settings</string>
+    <string name="cd_backdrop_image">Blurred wall backdrop</string>
+    <string name="cd_polaroid_photo">Polaroid bloom photo sticker</string>
+    <string name="cd_play_pause">Toggle music playback</string>
+    <string name="cd_next_track">Next track</string>
+    <string name="cd_cycle_weather">Cycle weather mood</string>
+    <string name="cd_edit_note">Edit quick note</string>
+    <string name="cd_add_focus">Toggle focus timer</string>
+    <string name="cd_widget_unstack">Unstack top widget</string>
+
+    <!-- Drawer & Sheet Labels -->
+    <string name="drawer_title">Sticker Drawer</string>
+    <string name="tab_builtin_stickers">Stickers</string>
+    <string name="tab_app_widgets">App Widgets</string>
+    <string name="drawer_tap_to_place">Tap to peel &amp; place on the wall</string>
+    <string name="no_app_widgets_found">No external app widgets available on this device.</string>
+    <string name="widget_bind_failed">Could not bind widget. Try another widget.</string>
+    <string name="widget_added">Sticker placed</string>
+    <string name="widget_removed">Sticker peeled off</string>
+    <string name="widget_stacked">Stacked into deck</string>
+    <string name="widget_unstacked">Popped from stack</string>
+    <string name="undo_action">Undo</string>
+
+    <!-- Backdrop Sheet -->
+    <string name="backdrop_title">Backdrop &amp; Blur</string>
+    <string name="backdrop_pick_photo">Pick Photo / Screenshot</string>
+    <string name="backdrop_presets">Curated Backdrops</string>
+    <string name="backdrop_preset_aurora">Aurora</string>
+    <string name="backdrop_preset_sunset">Sunset</string>
+    <string name="backdrop_preset_botanical">Botanical</string>
+    <string name="backdrop_blur_radius">GPU Blur Radius</string>
+    <string name="backdrop_live_shortcut_title">Live Blur Shortcut</string>
+    <string name="backdrop_live_shortcut_desc">Blur whatever app you were just using via Android\'s native blur API with the opening ripple.</string>
+    <string name="backdrop_open_live_blur">Preview Live Blur</string>
+    <string name="backdrop_pin_shortcut">Pin Shortcut</string>
+    <string name="backdrop_shortcut_pinned">Shortcut request sent</string>
+    <string name="backdrop_shortcut_unsupported">Use app icon long-press to launch Live Blur</string>
+    <string name="backdrop_blur_api_native">Native GPU RenderEffect</string>
+    <string name="backdrop_blur_api_fallback">Software Fast Blur</string>
+    <string name="backdrop_live_mode_badge">Live Blur</string>
+
+    <!-- Ripple Studio -->
+    <string name="studio_title">Ripple Studio</string>
+    <string name="studio_hint">Drag ring to place origin · Drag slider to shape wave</string>
+    <string name="studio_size">Size</string>
+    <string name="studio_height">Height</string>
+    <string name="studio_chromatic">Chromatic RGB</string>
+    <string name="studio_glow">Glow</string>
+    <string name="studio_shader_agsl">AGSL RuntimeShader</string>
+    <string name="studio_shader_canvas">Canvas Chromatic Ring</string>
+    <string name="studio_test_wave">Pulse</string>
+    <string name="studio_done">Save</string>
+    <string name="studio_reset">Reset</string>
+    <string name="studio_saved">Ripple spot saved</string>
+
+    <!-- Built-in Widget Defaults -->
+    <string name="widget_clock_name">Clock</string>
+    <string name="widget_weather_name">Weather</string>
+    <string name="widget_vinyl_name">Vinyl</string>
+    <string name="widget_note_name">Note</string>
+    <string name="widget_battery_name">Battery</string>
+    <string name="widget_polaroid_name">Polaroid</string>
+    <string name="widget_focus_name">Focus</string>
+    <string name="note_default_text">Iced matcha · 4pm</string>
+    <string name="note_dialog_title">Edit Note Sticker</string>
+    <string name="note_dialog_save">Save</string>
+    <string name="note_dialog_cancel">Cancel</string>
+    <string name="wall_empty_hint">Open the sticker drawer to stick widgets here</string>
+    <string name="open_drawer_action">Open Drawer</string>
+</resources>

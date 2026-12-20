@@ -1,0 +1,6 @@
+{
+  "name": "PeelWall",
+  "description": "Tactile Material You sticker widget wall with peel-and-place gestures, stacking, GPU blur shortcut, and AGSL chromatic ripples.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
