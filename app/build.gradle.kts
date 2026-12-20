@@ -9,13 +9,13 @@ plugins {
 }
 
 android {
-  namespace = "com.example"
-  compileSdk = 35
+  namespace = "com.aistudio.peelwall.rkvtzp"
+  compileSdk { version = release(37) { minorApiLevel = 0 } }
 
   defaultConfig {
     applicationId = "com.aistudio.peelwall.rkvtzp"
     minSdk = 33
-    targetSdk = 35
+    targetSdk = 37
     versionCode = 1
     versionName = "1.0.0"
 

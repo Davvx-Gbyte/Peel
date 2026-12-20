@@ -46,9 +46,9 @@
             </intent-filter>
             <!-- Exported actions for Key Mapper, Shortcut Launcher, Tasker, MacroDroid -->
             <intent-filter>
-                <action android:name="com.example.action.OPEN_INSTANT_RIPPLE" />
-                <action android:name="com.example.action.OPEN_RIPPLE_STUDIO" />
-                <action android:name="com.example.action.OPEN_STICKER_DRAWER" />
+                <action android:name="com.aistudio.peelwall.rkvtzp.action.OPEN_INSTANT_RIPPLE" />
+                <action android:name="com.aistudio.peelwall.rkvtzp.action.OPEN_RIPPLE_STUDIO" />
+                <action android:name="com.aistudio.peelwall.rkvtzp.action.OPEN_STICKER_DRAWER" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
             <meta-data
@@ -66,7 +66,7 @@
             android:theme="@style/Theme.PeelWall.BlurOverlay"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
-                <action android:name="com.example.action.OPEN_LIVE_BLUR" />
+                <action android:name="com.aistudio.peelwall.rkvtzp.action.OPEN_LIVE_BLUR" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
             <!-- Allows setting PeelWall as Default Assistant (hold power button to activate!) -->
@@ -106,7 +106,7 @@
             android:name=".services.DailyResumeReceiver"
             android:exported="true">
             <intent-filter>
-                <action android:name="com.example.action.DAILY_RESUME_ALARM" />
+                <action android:name="com.aistudio.peelwall.rkvtzp.action.DAILY_RESUME_ALARM" />
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
             </intent-filter>
         </receiver>
