@@ -3,7 +3,7 @@ name: Build test APK
 on:
   push:
     branches:
-      - release-build-v1.0.0
+      - main
   workflow_dispatch:
 
 permissions:
@@ -21,8 +21,8 @@ jobs:
       - uses: android-actions/setup-android@v3
         with:
           packages: ""
-      - name: Install Android SDK 35
-        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+      - name: Install Android SDK 37
+        run: sdkmanager "platforms;android-37"
       - name: Create debug signing key
         run: |
           keytool -genkeypair -v \
@@ -36,7 +36,7 @@ jobs:
             -validity 10000
       - uses: gradle/actions/setup-gradle@v4
       - name: Build debug APK
-        run: ./gradlew --no-daemon :app:assembleDebug
+        run: ./gradlew --no-daemon :app:compileDebugKotlin :app:assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: PeelWall-debug-1.0.0
