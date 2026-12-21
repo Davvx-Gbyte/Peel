@@ -2,7 +2,6 @@ import com.google.gms.googleservices.GoogleServicesPlugin.MissingGoogleServicesS
 
 plugins {
   alias(libs.plugins.android.application)
-  alias(libs.plugins.kotlin.android)
   alias(libs.plugins.kotlin.compose)
   alias(libs.plugins.google.devtools.ksp)
   alias(libs.plugins.secrets)
@@ -11,12 +10,12 @@ plugins {
 
 android {
   namespace = "com.aistudio.peelwall.rkvtzp"
-  compileSdk { version = release(37) { minorApiLevel = 0 } }
+  compileSdk { version = release(36) { minorApiLevel = 0 } }
 
   defaultConfig {
     applicationId = "com.aistudio.peelwall.rkvtzp"
     minSdk = 33
-    targetSdk = 37
+    targetSdk = 36
     versionCode = 1
     versionName = "1.0.0"
 
